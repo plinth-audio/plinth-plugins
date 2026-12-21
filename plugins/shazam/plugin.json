@@ -1,7 +1,7 @@
 {
   "id": "shazam",
   "name": "ShazamIO",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "api_version": 1,
   "author": "plinth",
   "description": "Song recognition via Shazam (unofficial, using ShazamIO). Needs internet."
