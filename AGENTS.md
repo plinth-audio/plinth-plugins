@@ -1,10 +1,10 @@
-# AGENTS.md – Plinth plugin catalog
+# AGENTS.md – plinth plugin catalog
 
 Notes for AI coding agents (and humans) working in this repository. Read [README.md](README.md) and
 [CONTRIBUTING.md](CONTRIBUTING.md) first.
 
 ## What this is
-The catalog of plugins that a Plinth stand can install with one click. A plugin can contain **widgets**
+The catalog of plugins that a plinth stand can install with one click. A plugin can contain **widgets**
 (subclasses of `View`) and/or **recognition services** (subclasses of `Recognizer`); both APIs live in the software
 repo `plinth-audio/plinth` (`app/plinth/views/base.py`, `app/plinth/recognition.py`).
 

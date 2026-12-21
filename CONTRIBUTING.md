@@ -7,7 +7,7 @@ installed there with one click. The catalog is built and published automatically
 ## Steps
 
 1. Write your plugin and test it on your computer. How to write views and recognition services is explained in
-   the [Plinth documentation](https://github.com/plinth-audio/plinth). Check it with the stand software:
+   the [plinth documentation](https://github.com/plinth-audio/plinth). Check it with the stand software:
    ```bash
    cd ../plinth/app
    ../.venv/bin/python -m plinth.plugins check ../../plinth-plugins/plugins/my-plugin
@@ -57,7 +57,7 @@ testing also `http://127.0.0.1:…`).
 
 ## Contributor agreement
 
-Plinth is free for noncommercial use, and the author grants commercial licenses on request. To keep that possible,
+plinth is free for noncommercial use, and the author grants commercial licenses on request. To keep that possible,
 every contribution must be licensable under the same terms. By opening a pull request you agree that:
 
 - you wrote the contribution yourself, or have the right to submit it;

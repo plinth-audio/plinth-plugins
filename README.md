@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/plinth-audio/plinth/main/docs/assets/logo/logo-dark.svg">
-  <img src="https://raw.githubusercontent.com/plinth-audio/plinth/main/docs/assets/logo/logo-light.svg" alt="Plinth" width="200">
+  <img src="https://raw.githubusercontent.com/plinth-audio/plinth/main/docs/assets/logo/logo-light.svg" alt="plinth" width="200">
 </picture>
 
-# Plinth – plugin catalog
+# plinth – plugin catalog
 
-Plugins for [Plinth](https://github.com/plinth-audio/plinth), the record stand that listens. Every stand can
+Plugins for [plinth](https://github.com/plinth-audio/plinth), the record stand that listens. Every stand can
 install plugins from this catalog with one click (web interface → Plugins → Catalog).
 
 [![Plugins](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2Fplinth-audio%2Fplinth-plugins%2Freleases%2Fdownload%2Fcatalog%2Fcatalog.json&query=%24.plugins.length&label=plugins%20in%20catalog)](https://github.com/plinth-audio/plinth-plugins/releases/tag/catalog)
