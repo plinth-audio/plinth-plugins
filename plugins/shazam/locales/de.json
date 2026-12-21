@@ -1,0 +1,14 @@
+{
+ "Song recognition via Shazam (unofficial, using ShazamIO). Needs internet.": "Musikerkennung über Shazam (inoffiziell, mit ShazamIO). Braucht Internet.",
+ "Recognizes almost any song via Shazam. Unofficial – may stop working at some point.": "Erkennt fast jedes Lied über Shazam. Inoffiziell – kann irgendwann aufhören zu funktionieren.",
+ "The recording is turned into a fingerprint on the stand; only the fingerprint is sent to Shazam's servers (Apple). For recognized songs, the stand also asks Apple's public iTunes search for the song length (only the track id, no audio). The access is unofficial (ShazamIO) and not approved by Apple.": "Der Mitschnitt wird auf dem Ständer in einen Fingerabdruck umgerechnet; nur dieser geht an die Server von Shazam (Apple). Für die Liedlänge fragt der Ständer bei erkannten Liedern zusätzlich die öffentliche iTunes-Suche von Apple (nur die Liednummer, kein Ton). Der Zugang ist inoffiziell (ShazamIO) und nicht von Apple freigegeben.",
+ "Language of song details": "Sprache der Angaben",
+ "English": "Englisch",
+ "German": "Deutsch",
+ "Shazam returns details such as genre and album in this language.": "In dieser Sprache liefert Shazam z. B. Genre und Albumangaben.",
+ "ShazamIO is not installed ({name}).": "ShazamIO ist nicht installiert ({name}).",
+ "Shazam is not responding (timeout).": "Shazam antwortet nicht (Zeitüberschreitung).",
+ "Shazam not reachable – is the stand connected to the internet? ({error})": "Shazam nicht erreichbar – ist der Ständer mit dem Internet verbunden? ({error})",
+ "Shazam is slowing down requests (too many). Next try in {minutes} minutes.": "Shazam bremst gerade (zu viele Anfragen). Neuer Versuch in {minutes} Minuten.",
+ "Shazam reported an error ({error}).": "Shazam meldet einen Fehler ({error})."
+}

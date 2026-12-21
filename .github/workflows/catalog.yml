@@ -1,0 +1,52 @@
+# Build and publish the plugin catalog whenever something under plugins/ changes on main.
+# Result: release "catalog" with catalog.json + <id>-<version>.zip. Stands read
+#   https://github.com/<repo>/releases/download/catalog/catalog.json
+# The release contains no app package, so app updates ignore it.
+name: Catalog
+
+on:
+  push:
+    branches: [main]
+    paths: ["plugins/**", "tools/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalog
+  cancel-in-progress: false
+
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the software (to check plugins the way a stand does)
+        uses: actions/checkout@v4
+        with:
+          repository: plinth-audio/plinth
+          path: _plinth
+      - run: mv _plinth ../plinth
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: App environment (same as on the stand)
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r ../plinth/app/requirements.txt
+      - name: Build catalog
+        run: >
+          python tools/catalog.py --repo "$GITHUB_REPOSITORY" --out dist
+          --published "https://github.com/$GITHUB_REPOSITORY/releases/download/catalog/catalog.json"
+          --report "$GITHUB_STEP_SUMMARY"
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view catalog >/dev/null 2>&1 || gh release create catalog --title "Plugins (catalog)" \
+            --notes "Maintained automatically. Install plugins in your stand's web interface under Plugins → Catalog." \
+            --latest=false
+          # Zips first, catalog.json last: stands never see an entry without its file
+          gh release upload catalog dist/*.zip --clobber
+          gh release upload catalog dist/catalog.json --clobber
