@@ -8,7 +8,9 @@
 Plugins for [Plinth](https://github.com/plinth-audio/plinth), the record stand that listens. Every stand can
 install plugins from this catalog with one click (web interface → Plugins → Catalog).
 
-> **Status:** the catalog is live – every stand sees these plugins under Plugins → Catalog.
+[![Catalog](https://img.shields.io/github/actions/workflow/status/plinth-audio/plinth-plugins/catalog.yml?branch=main&label=catalog)](https://github.com/plinth-audio/plinth-plugins/releases/tag/catalog)
+[![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-blue)](LICENSE.md)
+
 
 | Plugin | What it does |
 |---|---|
