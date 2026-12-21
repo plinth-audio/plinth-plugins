@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/plinth-audio/plinth/main/docs/assets/logo/logo-dark.svg">
+  <img src="https://raw.githubusercontent.com/plinth-audio/plinth/main/docs/assets/logo/logo-light.svg" alt="Plinth" width="200">
+</picture>
+
 # Plinth – plugin catalog
 
 Plugins for [Plinth](https://github.com/plinth-audio/plinth), the record stand that listens. Every stand can
