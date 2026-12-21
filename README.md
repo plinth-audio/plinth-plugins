@@ -3,7 +3,7 @@
 Plugins for [Plinth](https://github.com/plinth-audio/plinth), the record stand that listens. Every stand can
 install plugins from this catalog with one click (web interface → Plugins → Catalog).
 
-> **Status:** work in progress. The catalog will go live with the first public release.
+> **Status:** the catalog is live – every stand sees these plugins under Plugins → Catalog.
 
 | Plugin | What it does |
 |---|---|
