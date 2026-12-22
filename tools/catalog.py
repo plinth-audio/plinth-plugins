@@ -202,8 +202,8 @@ def main():
             problems.append(result.get("message", "check failed"))
         elif (err := check_pi_wheels(result.get("packages", []))):
             problems.append(err)
-        elif not result.get("effects") and not result.get("recognizers"):
-            problems.append("contains neither a view nor a recognition service")
+        elif not result.get("effects") and not result.get("recognizers") and not result.get("sources"):
+            problems.append("contains no view, no recognition service and no title source")
 
         hints = review_hints(src)
         state = "❌" if problems else ("🆕" if not old else ("⬆️" if old.get("sha256") != sha else "✅"))
@@ -211,6 +211,7 @@ def main():
                    f"- {'Official' if pid in official else 'Community'}, by {meta['author'] or '–'}",
                    f"- Views: {', '.join(e['name'] for e in result.get('effects', [])) or '–'}",
                    f"- Recognition: {', '.join(r['name'] + (' (sends audio)' if r.get('sends_audio') else '') for r in result.get('recognizers', [])) or '–'}",
+                   f"- Title sources: {', '.join(r['name'] for r in result.get('sources', [])) or '–'}",
                    f"- Extra packages: {', '.join(result.get('packages', [])) or '–'}",
                    f"- Files: {', '.join(files_of(src))}"]
         report += [f"- **Error:** {x}" for x in problems]
@@ -231,6 +232,7 @@ def main():
             "views": [e["name"] for e in result.get("effects", [])],
             "recognizers": [{"name": r["name"], "sends_audio": r.get("sends_audio", True)}
                             for r in result.get("recognizers", [])],
+            "sources": [r["name"] for r in result.get("sources", [])],
             "requirements": plugin_deps.read_requirements(src),
             "_data": data,
         })

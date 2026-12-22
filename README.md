@@ -15,6 +15,7 @@ install plugins from this catalog with one click (web interface → Plugins → 
 | Plugin | What it does |
 |---|---|
 | [`shazam`](plugins/shazam/) | Song recognition via ShazamIO. Uses an **unofficial** Shazam interface: it may stop working at any time and is not affiliated with Shazam or Apple. Sends short audio snippets (as fingerprints) to Shazam. |
+| [`sonos`](plugins/sonos/) | Shows title, cover and progress of what your Sonos speaker is playing. Only asks the speakers in your home network, no account. Not officially documented by Sonos and not affiliated with it. |
 
 ## How it works
 

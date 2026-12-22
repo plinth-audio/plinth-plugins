@@ -36,6 +36,7 @@ It must end with `OK: N plugins checked.` The first run downloads the plugins' p
 - A service that sends audio (or fingerprints) to the internet must say so (`sends_audio`) so the stand asks
   the user first. Respect rate limits (`min_interval`, `RecognizerError.retry_after`).
 - `shazam` uses an **unofficial** interface; keep the disclaimer in its README and description.
+- `sonos` uses an **undocumented** local interface and only reads: never add commands that control the speaker.
 - English everywhere (code, comments, UI labels, docs).
 - Stored ids (`id`, setting keys, option values) never change once published: users' settings depend on them.
 

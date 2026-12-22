@@ -1,0 +1,9 @@
+{
+ "Shows title, cover and progress of what your Sonos speaker is playing. Only uses your home network, no account needed.": "Zeigt Titel, Cover und Fortschritt von dem, was dein Sonos-Lautsprecher spielt. Nutzt nur dein Heimnetz, kein Konto nötig.",
+ "Your Sonos speaker reports what is playing. Without an account, only in your home network.": "Dein Sonos-Lautsprecher meldet, was läuft. Ohne Konto, nur in deinem Heimnetz.",
+ "Room": "Raum",
+ "Automatic": "Automatisch",
+ "Which speaker to follow. \"Automatic\" takes the one that is playing something.": "Welchem Lautsprecher der Ständer folgt. „Automatisch“ nimmt den, der gerade etwas spielt.",
+ "No Sonos speaker found. Are the stand and the speaker in the same network?": "Kein Sonos-Lautsprecher gefunden. Sind Ständer und Lautsprecher im selben Netz?",
+ "The Sonos speaker \"{room}\" is not reachable.": "Der Sonos-Lautsprecher „{room}“ ist nicht erreichbar."
+}

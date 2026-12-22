@@ -1,0 +1,8 @@
+{
+  "id": "sonos",
+  "name": "Sonos",
+  "version": "1.0.0",
+  "api_version": 3,
+  "author": "plinth",
+  "description": "Shows title, cover and progress of what your Sonos speaker is playing. Only uses your home network, no account needed."
+}
